@@ -7,7 +7,6 @@ namespace Practice12
     {
         public static void Main()
         {
-            Console.OutputEncoding = Encoding.UTF8;
             Console.WriteLine("ПРАКТИЧЕСКАЯ №12 • ШЛЮЗ УВЕДОМЛЕНИЙ");
             NotificationChannel[] channels = new NotificationChannel[3];
             channels[0] = new EmailChannel("Почта");
